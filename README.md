@@ -82,5 +82,4 @@ Transformer des données brutes sur les livres en dashboards interactifs pour fa
 
 ---
 
-## 📂 Fichier
-- bookpr.pbix
+
